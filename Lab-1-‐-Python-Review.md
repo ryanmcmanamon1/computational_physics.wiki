@@ -17,7 +17,7 @@ print (f"My age is {myage}")
 ```
 
 # Lists
-Practiced created lists and printing out certain elements of the lists.
+Practiced creating lists and printing out certain elements of the lists.
 ```python
 sub_1 = []
 sub_1.append('One')
@@ -41,6 +41,15 @@ for num in range(0,1000):
   list.append(num*13)
 print(list)
 len(list)
+
+total = 0
+num = 0
+while total + num <= 100:
+  total += num
+  num += 3
+
+
+print(total)
 ```
 
 # Basic Plotting
