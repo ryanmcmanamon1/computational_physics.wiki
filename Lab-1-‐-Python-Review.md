@@ -41,7 +41,7 @@ len(list)
 ```
 
 # Basic Plotting
-Plotted three graphs based on our solution to a kinematics problem
+Plotted three graphs based on solution to a kinematics problem
 ![image](https://github.com/user-attachments/assets/2bbe679b-6344-48fb-be1d-9999668b8d9e)
 ![image](https://github.com/user-attachments/assets/1aedcf1e-81b9-4469-be8e-37b88ffeb6a5)
 ![image](https://github.com/user-attachments/assets/a416845a-e709-4ed5-af9c-854f1ff0b749)
