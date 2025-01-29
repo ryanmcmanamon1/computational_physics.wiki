@@ -15,9 +15,7 @@ In this lab we reviewed basic python syntax, functions, plotting, and other pyth
 Edited print statements and simple calculations to ensure proper syntax.
 ```python
 myage = 19
-
 print (f"My age is {myage}")
-
 
 from math import pi,cos
 angle = pi/4.0
