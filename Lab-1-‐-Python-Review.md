@@ -18,10 +18,9 @@ myage = 19
 
 print (f"My age is {myage}")
 
+
 from math import pi,cos
 angle = pi/4.0
-
-
 print(cos(angle))
 ```
 
