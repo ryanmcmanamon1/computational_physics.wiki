@@ -8,7 +8,10 @@ This lab was a review of python basics such as:
 - Functions
 - Basic Plotting
 
-## Python Syntax
+##Overview
+In this lab we reviewed basic python syntax, functions, plotting, and other python basics
+
+### Python Syntax
 Edited print statements and simple calculations to ensure proper syntax.
 ```python
 myage = 19
@@ -16,7 +19,7 @@ myage = 19
 print (f"My age is {myage}")
 ```
 
-## Lists
+### Lists
 Practiced creating lists and printing out certain elements of the lists.
 ```python
 sub_1 = []
@@ -33,7 +36,7 @@ newlist = [sub_1, sub_2]
 print(newlist)
 ```
 
-## Loops
+### Loops
 Practiced with for and while loops.
 ```python
 list = []
@@ -52,6 +55,6 @@ while total + num <= 100:
 print(total)
 ```
 
-## Basic Plotting
+### Basic Plotting
 Plotted three graphs based on solution to a kinematics problem.
 ![image](https://github.com/user-attachments/assets/2bbe679b-6344-48fb-be1d-9999668b8d9e)
