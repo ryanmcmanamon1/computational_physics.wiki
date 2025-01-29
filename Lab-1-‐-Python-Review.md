@@ -14,6 +14,7 @@ Edited print statements and simple calculations to ensure proper syntax
 myage = 19
 
 print (f"My age is {myage}")
+```
 
 # Markdown
 Used Latex to type text in bold, italics, and both. As well, made bullet points and practiced writing equations
@@ -27,6 +28,7 @@ V2f=V2i+2ad
 v=v0+at 
 
 v2=v20+2aΔx
+```
 
 # Loops
 Practiced with for and while loops
@@ -36,36 +38,10 @@ for num in range(0,1000):
   list.append(num*13)
 print(list)
 len(list)
+```
 
 # Basic Plotting
 Plotted three graphs based on our solution to a kinematics problem
-```python
-import matplotlib.pyplot as plt
-
-t = np.linspace(0,5,100)
-a = -9.81*np.ones(len(t))
-v = 15
-y = 50 + 15*t - 4.9*t**2
-vf = v + a*t
-
-plt.figure()
-
-plt.subplot(3,1,1)
-plt.plot(t, a)
-plt.title("Acceleration vs.Time")
-plt.xlabel("Time")
-plt.ylabel("Acceleration")
-
-plt.subplot(3,1,2)
-plt.plot(t, vf)
-plt.title("Velocity vs. Time")
-plt.xlabel("Time")
-plt.ylabel("Velocity")
-
-plt.subplot(3,1,3)
-plt.plot(t, y)
-plt.title("Position vs. Time")
-plt.xlabel("Time")
-plt.ylabel("Position")
-
-
+![image](https://github.com/user-attachments/assets/2bbe679b-6344-48fb-be1d-9999668b8d9e)
+![image](https://github.com/user-attachments/assets/1aedcf1e-81b9-4469-be8e-37b88ffeb6a5)
+![image](https://github.com/user-attachments/assets/a416845a-e709-4ed5-af9c-854f1ff0b749)
