@@ -1,5 +1,5 @@
 # Lab Goals
-This lab was a review of python basics such as:
+This Goal of this lab was to review of python basics such as:
 - Python Syntax
 - Markdown
 - Formatted Printing
