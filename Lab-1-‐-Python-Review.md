@@ -8,7 +8,7 @@ This lab was a review of python basics such as:
 - Functions
 - Basic Plotting
 
-##Overview
+## Overview
 In this lab we reviewed basic python syntax, functions, plotting, and other python basics
 
 ### Python Syntax
