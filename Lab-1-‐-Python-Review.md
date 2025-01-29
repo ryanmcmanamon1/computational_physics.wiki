@@ -40,7 +40,7 @@ print(newlist)
 ```
 
 ### Loops
-Practiced with for and while loops.
+Practiced with for and while loops to cycle through data.
 ```python
 list = []
 for num in range(0,1000):
