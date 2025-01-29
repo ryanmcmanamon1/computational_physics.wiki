@@ -9,29 +9,32 @@ This lab was a review of python basics such as:
 - Basic Plotting
 
 # Python Syntax
-Edited print statements and simple calculations to ensure proper syntax
+Edited print statements and simple calculations to ensure proper syntax.
 ```python
 myage = 19
 
 print (f"My age is {myage}")
 ```
 
-# Markdown
-Used Latex to type text in bold, italics, and both. As well, made bullet points and practiced writing equations
+# Lists
+Practiced created lists and printing out certain elements of the lists.
 ```python
-F⃗ =ma⃗  
+sub_1 = []
+sub_1.append('One')
+sub_1.append('Two')
+sub_1.append('Three')
 
-V2f=V2i+2ad 
+sub_2 = []
+sub_2.append(1)
+sub_2.append(2)
+sub_2.append(3)
 
-Δx=v0t+(1/2)at2 
-
-v=v0+at 
-
-v2=v20+2aΔx
+newlist = [sub_1, sub_2]
+print(newlist)
 ```
 
 # Loops
-Practiced with for and while loops
+Practiced with for and while loops.
 ```python
 list = []
 for num in range(0,1000):
@@ -41,7 +44,7 @@ len(list)
 ```
 
 # Basic Plotting
-Plotted three graphs based on solution to a kinematics problem
+Plotted three graphs based on solution to a kinematics problem.
 ![image](https://github.com/user-attachments/assets/2bbe679b-6344-48fb-be1d-9999668b8d9e)
 ![image](https://github.com/user-attachments/assets/1aedcf1e-81b9-4469-be8e-37b88ffeb6a5)
 ![image](https://github.com/user-attachments/assets/a416845a-e709-4ed5-af9c-854f1ff0b749)
