@@ -73,7 +73,7 @@ plt.imshow(myimage)
 ![image](https://github.com/user-attachments/assets/8481ecd9-4b37-4472-bb49-f7a572dc4e70)
 
 ### Histogram Mean and Standard Deviation
-Practiced data visualization function such as best fit lines, standard deviation, and mean
+Practiced data visualization function such as best fit lines, standard deviation, slope, intercept, and mean
 ```python
 plt.plot(frequency, voltage, 'bo')
 plt.xlabel('Frequency')
@@ -84,8 +84,12 @@ xline = np.linspace(min(frequency),max(frequency),100)
 yline = np.polyval(c,xline)
 
 plt.plot(xline,yline)
+
+print("h= ",c[0]*1.6e-19)
+print("work= ",c[1])
 ```
-![image](https://github.com/user-attachments/assets/0f589b90-8619-4900-843b-7a1fb8cda192)
+![image](https://github.com/user-attachments/assets/4a76f75d-0b85-4dbb-9691-032922a5735e)
+
 
 ```python
 plt.axvline(np.mean(gauss_values),color = 'r')
