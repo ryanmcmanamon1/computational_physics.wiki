@@ -4,7 +4,8 @@ The goal of this lab was to practice with different plot types and data visualiz
 ## Overview
 In this lab we practiced using different plot types and data visulation functions
 
-### Practiced pulling data from a files
+### Pulling Data from files
+Practiced pulling data from a files
 ```python
 !wget http://www-personal.umich.edu/~mejn/cp/data/stars.txt
 
@@ -13,7 +14,8 @@ temp = star_data[:,0]
 mag = star_data[:,1]
 ```
 
-### Practiced creating multiple plots on same plot
+### Subplots
+Practiced creating multiple plots on same plot
 ```python
 theta = np.linspace(0,2*np.pi,200)
 r = np.sin(theta)
@@ -50,7 +52,8 @@ plt.plot(theta,np.tan(theta))
 ```
 ![image](https://github.com/user-attachments/assets/88df9d0d-13ec-4a22-9c51-41598a710983)
 
-### Practiced different types of plots such as scatter plots
+### Scatter plots
+Practiced different types of plots such as scatter plots
 ```python
 plt.scatter(temp,mag,c=temp)
 plt.xlabel('Temperature')
@@ -58,7 +61,8 @@ plt.ylabel('Magnitude')
 ```
 ![image](https://github.com/user-attachments/assets/67af0227-3d30-4aa7-afa6-34e243d82cb2)
 
-### Practiced uploading and displaying images
+### Image Uploading
+Practiced uploading and displaying images
 ```python
 from google.colab import files
 uploaded = files.upload()
@@ -68,7 +72,8 @@ plt.imshow(myimage)
 
 ![image](https://github.com/user-attachments/assets/8481ecd9-4b37-4472-bb49-f7a572dc4e70)
 
-### Practiced data visualization function such as best fit lines, standard deviation, and mean
+### Histogram Mean and Standard Deviation
+Practiced data visualization function such as best fit lines, standard deviation, and mean
 ```python
 plt.plot(frequency, voltage, 'bo')
 plt.xlabel('Frequency')
@@ -89,7 +94,7 @@ plt.axvline(np.mean(gauss_values) + np.std(gauss_values), color = 'g')
 ```
 ![image](https://github.com/user-attachments/assets/d7d32776-ca6a-4429-a5e8-a1c586415c59)
 
-### Practiced 3d Plots
+### 3d Plots
 ```python
 fig = plt.figure()
 ax = plt.axes(projection = '3d')
@@ -99,7 +104,8 @@ y = np.sin(time)
 plt.plot(x,y,time)
 plt.title('Spiral Motion')
 ```
-![image](https://github.com/user-attachments/assets/3171afa2-404d-4e78-808d-8d33d23cef7b)
+![image](https://github.com/user-attachments/assets/da236427-e32e-499a-90b6-e823acf81072)
+
 
 ### Extra Practice with plot of choice
 ```python
