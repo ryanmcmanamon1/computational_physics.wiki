@@ -58,3 +58,51 @@ plt.title("Number of Nuclei")
 Depending on how many steps we use, by changing dt, we get varying degrees of accuracy. The more steps you choose, a smaller dt, the more accurate your solution will be.
 ![image](https://github.com/user-attachments/assets/981e85ff-c3ee-4688-be3e-7133dd9d751a)
 
+##### Other examples of the Euler Method
+Another examples of the Euler method can be seen in modeling the speed of a cyclist. We can show how air resistance will affect the change in speed of the cyclist by using different calculate function, one that accounts for air resistant and one that doesn't. We can plot both on the same figure to see the change in speed. 
+```python 
+def initialize(v0,tmax,dt):
+  nsteps = int(tmax/dt)
+  v = np.zeros(nsteps)
+  t = np.zeros(nsteps)
+  v[0]=v0
+  return t , v
+
+def accel_resist(P,m,v,B2):
+  ares = P/(m*v) - (B2/m)*v**2
+  return ares
+
+def calculate_resist(t,v,dt,P,m,B2):
+  for i in range(1,len(t)):
+    v[i] = v[i-1] + accel_resist(P,m,v[i-1],B2) * dt
+    t[i] = t[i-1] + dt
+  return t,v
+
+P = 400
+m = 70
+v0 = 4
+dt = 0.1
+tmax = 200
+rho = 1.225
+C = 0.5
+A = 0.33
+
+B2 = (1/2*C*rho*A)
+
+tnoair,vnoair = initialize(v0,tmax,dt)
+tnoair,vnoair = calculate(tnoair,vnoair,dt,P,m)
+
+tair,vair = initialize(v0,tmax,dt)
+tair,vair = calculate_resist(tair,vair,dt,P,m,B2)
+
+plt.figure(figsize = (6,6))
+plt.plot(tnoair,vnoair,label="No Air Resistance")
+plt.plot(tair,vair,ls='--',label="Air Resistance")
+plt.xlabel('Time (sec)')
+plt.ylabel('Velocity (m/s)')
+plt.legend()
+plt.title('Cyclist with air resistance')
+```
+![image](https://github.com/user-attachments/assets/b9fd156f-eb0e-48ce-851b-2856e6430d24)
+
+
