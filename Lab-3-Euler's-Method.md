@@ -68,9 +68,19 @@ def initialize(v0,tmax,dt):
   v[0]=v0
   return t , v
 
+def acceleration(P,m,v):
+  a = P/(m*v)
+  return a
+
 def accel_resist(P,m,v,B2):
   ares = P/(m*v) - (B2/m)*v**2
   return ares
+
+def calculate(t,v,dt,P,m):
+  for i in range(1,len(t)):
+    v[i] = v[i-1] + acceleration(P,m,v[i-1]) * dt
+    t[i] = t[i-1] + dt
+  return t , v
 
 def calculate_resist(t,v,dt,P,m,B2):
   for i in range(1,len(t)):
