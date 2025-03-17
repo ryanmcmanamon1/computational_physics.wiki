@@ -110,7 +110,7 @@ plt.title('Plot of time vs. x position')
 ![image](https://github.com/user-attachments/assets/d6b18723-9d8c-4757-a443-914691f8a78f)
 
 ### How launch angle affects motion
-We can use a for loop to calculate and graph the motion of the projectile for varying angles of theta to see how the launch angle affects the motion. With air resistance the range increases as the angle increases to a certain point. Then, it decreases because the x component of the velocity begins to decrease as the angle increases.
+We can use a for loop to calculate and graph the motion of the projectile for varying angles of theta to see how the launch angle affects the motion. With air resistance the range increases as the angle increases to a certain point. Then, it decreases because the x component of the velocity begins to decrease as the angle increases. We can also use this model to show the effect of air resistance on the range of the projectile at different launch angles. 
 ```python
 theta0_deg = np.arange(15,90,15)
 theta0 = np.radians(theta0_deg)
@@ -131,4 +131,6 @@ for i in theta0_deg:
   plt.title('Plot of x vs. y position for varying  degrees of theta')
   plt.legend()
 ```
-![image](https://github.com/user-attachments/assets/2eaac978-19d9-43c7-a87a-83dca7f533bc)
+![image](https://github.com/user-attachments/assets/91617d70-73af-48fc-9a53-041bf7f30d93)
+![image](https://github.com/user-attachments/assets/eed14964-d964-4a32-af07-6bf30f04e7b9)
+
