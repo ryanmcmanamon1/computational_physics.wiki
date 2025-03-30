@@ -23,7 +23,7 @@ def trap(y,x):
 ```
 
 ### Area under a Half Circle
-TO find the area under a half circle we can use the x values of the function. However, the y values must be converted to find the "height" of the curve. Using a new function, mycircle, we can find the height of the curve and then plug these valued into the trapezoid function. Notice how the 
+To find the area under a half circle we can use the x values of the function. However, the y values must be converted to find the "height" of the curve. Using a new function, mycircle, we can find the height of the curve and then plug these valued into the trapezoid function. Notice how the 
 ```python
 def mycircle(x,r=2):
   '''
